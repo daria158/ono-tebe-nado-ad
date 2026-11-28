@@ -1,1 +1,4 @@
-https://github.com/daria158/ono-tebe-nado.git
+# Оно тебе надо
+
+Проектная работа Яндекс Практикума.
+
