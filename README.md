@@ -1,2 +1,3 @@
-# https://github.com/daria158/ono-tebe-nado
+# Оно тебе надо
 
+Репозиторий: https://github.com/daria158/ono-tebe-nado
